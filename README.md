@@ -1,8 +1,10 @@
+
+
 # ⚡ God-Tier System Instructions (BDL Apex Prime v3.0)
 
 > Elite-level LLM prompts designed for zero-latency execution, precise reasoning, and hallucination control. Home of the BDL Apex Prime engine.
 
-## 🚀 Overview
+## 🚀 Overview 
 คลังรวม System Instructions ระดับสูง สำหรับ LLM โดยเฉพาะ  
 ทุก prompt ถูกออกแบบเพื่อให้ AI ตอบสนองรวดเร็ว แม่นยำ และควบคุมการมั่วข้อมูลได้ดีที่สุด
 
