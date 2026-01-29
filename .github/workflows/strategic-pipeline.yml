@@ -70,4 +70,4 @@ jobs:
           echo "| ✨ System Check | ${{ needs.system_check.result }} |" >> $GITHUB_STEP_SUMMARY
           echo "" >> $GITHUB_STEP_SUMMARY
           echo "### 🏛️ Architect's Final Insight" >> $GITHUB_STEP_SUMMARY
-          echo "> ระบบได้รับการปรับจูนแบบ Resilient แล้ว พร้อมสำหรับการจัดการชุดคำสั่ง God-Tier" >> $GITHUB_STEP_SUMMARY
+          echo "> ระบบได้รับการปรับ จูนแบบ Resilient แล้ว พร้อมสำหรับการจัดการชุดคำสั่ง God-Tier" >> $GITHUB_STEP_SUMMARY
