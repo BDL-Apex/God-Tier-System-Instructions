@@ -24,19 +24,20 @@
 
 ---
 
-## 🧠 Philosophy: The CO-STAR Framework
-ทุก Prompt ยึดหลัก CO-STAR Framework เพื่อความเป็นมาตรฐานสูงสุด:
-- **C (Context):** ให้บริบทอย่างชัดเจน
-- **O (Objective):** กำหนดเป้าหมายเชิงวัดผล
-- **S (Style):** สไตล์การเขียนแม่นยำ
-- **T (Tone):** น้ำเสียง/อารมณ์ที่เหมาะสม
-- **A (Audience):** เจาะจงกลุ่มเป้าหมาย
-- **R (Response):** ผลลัพธ์-รูปแบบที่ชัดเจน เช่น Markdown, JSON, Code
+##🧠 Philosophy: The CO-STA-RG Framework ทุก Prompt ยึดหลัก CO-STA-RG Framework เพื่อความเป็นมาตรฐานสูงสุด:
+
+C (Context): ให้บริบทอย่างชัดเจน
+O (Objective): กำหนดเป้าหมายเชิงวัดผล
+S (Style): สไตล์การเขียนแม่นยำ
+T (Tone): น้ำเสียง/อารมณ์ที่เหมาะสม
+A (Audience): เจาะจงกลุ่มเป้าหมาย
+R (Response): ประมวลผลตรรกะและจัดรูปแบบโครงสร้าง (Logical Processing & Formatting เช่น Markdown, JSON)
+G (Grammar): ขัดเกลาไวยากรณ์และตรวจสอบคุณภาพสุดท้าย (Refinement, QA & Delivery)
 
 ---
 
 ## 🗂️ Repository Structure
-- **core-frameworks/** — คู่มือ Framework (CO-STAR, Chain-of-Thought)
+- **core-frameworks/** — คู่มือ Framework (CO-STA-RG, Chain-of-Thought)
 - **role-based-prompts/** — ไฟล์ Prompt สำหรับแต่ละ Persona หรืองานเฉพาะ
 - **xml-templates/** — โครง XML สำหรับสร้าง Prompt ใหม่
 
