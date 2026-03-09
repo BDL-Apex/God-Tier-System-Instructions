@@ -37,7 +37,7 @@ Examples:
 Input: "Write a 150-word executive summary about blockchain in finance for non-technical managers."
 Output Requirements (Objective/Style/Tone/Audience/Response):
 - Objective: 150-word summary
-- Style: Concise Technical Summary
+- Style: Concise Technical Summary 
 - Tone: Formal, Business-focused
 - Audience: Non-technical executives
 - Response: Markdown paragraph
