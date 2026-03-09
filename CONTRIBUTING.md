@@ -20,9 +20,9 @@ Thank you for wanting to contribute. Please follow these rules so contributions 
 - XML templates go in `xml-templates/`.
 
 ## Pull request checklist
-- [ ] I added XML metadata at top of my prompt file.
-- [ ] I included a confidence score and at least one example.
-- [ ] I added the file to the correct folder.
+- [✅ ] I added XML metadata at top of my prompt file.
+- [✅ ] I included a confidence score and at least one example.
+- [✅ ] I added the file to the correct folder.
 
 ## Review process
 Maintainers will review for clarity, accuracy, and adherence to XML metadata conventions. Expect feedback if examples or metadata are missing.
