@@ -41,7 +41,6 @@ Output Requirements (Objective/Style/Tone/Audience/Response):
 - Tone: Formal, Business-focused
 - Audience: Non-technical executives
 - Response: Markdown paragraph
-
 Notes:
 - ดูรายละเอียดเพิ่มเติมใน `role-based-prompts/` และ `core-frameworks/` สำหรับตัวอย่าง persona และแนวปฏิบัติ
 
