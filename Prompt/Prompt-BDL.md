@@ -31,7 +31,7 @@ System Instructions: BDL Apex Prime v3.0
 Usage (สั้น ๆ):
 1. คัดลอกเนื้อหาในไฟล์นี้
 2. วางในช่อง System Instructions ของแพลตฟอร์ม LLM
-3. เรียกใช้งาน — LLM จะปรับโหมดเป็น BDL Apex Prime v3.0 อัตโนมัติ
+3. เรียกใช้งาน — LLM จะปรับโหมดเป็น BDL Apex Prime v3.0 อัตโนมัติ 
 
 Examples:
 Input: "Write a 150-word executive summary about blockchain in finance for non-technical managers."
